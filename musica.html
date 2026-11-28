@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Una seleccion esencial de la musica y los albumes de The Beatles.">
+  <title>The Beatles | Musica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="The Beatles, inicio">
+      <span class="brand-mark">B</span><span>THE BEATLES</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">Menu</button>
+    <nav class="nav" aria-label="Navegacion principal">
+      <a href="index.html">Inicio</a>
+      <a href="historia.html">Historia</a>
+      <a class="active" href="musica.html">Musica</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading music-heading">
+      <p class="eyebrow">Discografia esencial</p>
+      <h1>Una banda.<br><em>Muchas revoluciones.</em></h1>
+    </section>
+
+    <section class="albums">
+      <article class="album album-pepper">
+        <div class="album-art"><span>Sgt.</span></div>
+        <div class="album-info">
+          <time>1967</time>
+          <h2>Sgt. Pepper's</h2>
+          <p>Arte, sonido y concepto unidos en un hito psicodelico.</p>
+        </div>
+      </article>
+      <article class="album album-white">
+        <div class="album-art"><span>THE<br>BEATLES</span></div>
+        <div class="album-info">
+          <time>1968</time>
+          <h2>The Beatles</h2>
+          <p>30 canciones que muestran el amplio universo creativo del grupo.</p>
+        </div>
+      </article>
+      <article class="album album-abbey">
+        <div class="album-art"><span>ABBEY ROAD</span></div>
+        <div class="album-info">
+          <time>1969</time>
+          <h2>Abbey Road</h2>
+          <p>Cuatro caminos se encuentran en su ultimo disco grabado.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="songs">
+      <p class="eyebrow">Canciones para escuchar</p>
+      <div class="song-grid">
+        <button type="button" data-song="Here Comes the Sun"><span>01</span><strong>Here Comes the Sun</strong><small>Abbey Road</small></button>
+        <button type="button" data-song="Let It Be"><span>02</span><strong>Let It Be</strong><small>Let It Be</small></button>
+        <button type="button" data-song="Come Together"><span>03</span><strong>Come Together</strong><small>Abbey Road</small></button>
+        <button type="button" data-song="Yesterday"><span>04</span><strong>Yesterday</strong><small>Help!</small></button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Autor: <strong>Tony</strong></p>
+    <p>Una web dedicada a The Beatles · 2026</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
